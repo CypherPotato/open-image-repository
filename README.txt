@@ -1,0 +1,112 @@
+Esse repositório contém imagens geradas por IA separadas por assuntos e categorias.
+
+Todas as imagens foram geradas pelo Whisk da Google
+https://labs.google/fx/pt/tools/whisk
+
+O uso não é licenciado: use para o fim que achar melhor.
+
+Todas as imagens estão em formato paisagem.
+
+É possível acessar as imagens pelo proxy reverso:
+    
+    https://public.aivax.net/file/aivax-public/open-ai-cdn/<diretório>/<id>.webp
+
+Exemplo:
+    
+    https://public.aivax.net/file/aivax-public/open-ai-cdn/profile_pictures/5.webp
+
+O id é um número entre [x...y] por diretório.
+
+Diretórios disponíveis:
+    
+	/aqua_park [id 1...7]
+	/architeture [id 1...12]
+	/art [id 1...10]
+	/creative [id 1...12]
+	/development [id 1...7]
+	/elderly [id 1...8]
+	/engineering [id 1...6]
+	/profile_pictures [id 1...22]
+	/hospitals [id 1...10]
+	/law [id 1...12]
+	/medical [id 1...6]
+	/models [id 1...8]
+	/music_studio [id 1...12]
+	/nature [id 1...8]
+	/party [id 1...7]
+	/people [id 1...12]
+	/political_blue [id 1...6]
+	/political_green [id 1...6]
+	/political_red [id 1...6]
+	/political_yellow [id 1...6]
+	/psychology [id 1...5]
+	/relationship [id 1...8]
+	/remote_work [id 1...6]
+	/shopping [id 1...8]
+	/veterinarian [id 1...12]
+	/agriculture [id 1...12]
+	/aqua_park [id 1...7]
+	/architeture [id 1...12]
+	/art [id 1...10]
+	/children [id 1...10]
+	/creative [id 1...12]
+	/dentist [id 1...10]
+	/development [id 1...7]
+	/elderly [id 1...8]
+	/engineering [id 1...6]
+	/hospitals [id 1...10]
+	/law [id 1...12]
+	/medical [id 1...16]
+	/models [id 1...8]
+	/music_studio [id 1...12]
+	/nature [id 1...8]
+	/party [id 1...7]
+	/people [id 1...12]
+	/pharmacy [id 1...10]
+	/political_blue [id 1...6]
+	/political_green [id 1...6]
+	/political_red [id 1...6]
+	/political_yellow [id 1...6]
+	/profile_pictures [id 1...34]
+	/psychology [id 1...5]
+	/relationship [id 1...8]
+	/remote_work [id 1...6]
+	/shopping [id 1...8]
+	/university [id 1...14]
+	/veterinarian [id 1...12]
+	/agriculture [id 1...12]
+	/animals_cats [id 1...6]
+	/animals_dogs [id 1...10]
+	/animals_wild [id 1...12]
+	/aqua_park [id 1...7]
+	/architeture [id 1...12]
+	/art [id 1...10]
+	/children [id 1...10]
+	/creative [id 1...12]
+	/dentist [id 1...10]
+	/development [id 1...7]
+	/elderly [id 1...8]
+	/engineering [id 1...6]
+	/hospitals [id 1...10]
+	/law [id 1...12]
+	/medical [id 1...16]
+	/models [id 1...8]
+	/music_studio [id 1...12]
+	/nature [id 1...8]
+	/party [id 1...7]
+	/people [id 1...12]
+	/pharmacy [id 1...10]
+	/political_blue [id 1...6]
+	/political_green [id 1...6]
+	/political_red [id 1...6]
+	/political_yellow [id 1...6]
+	/profile_pictures [id 1...34]
+	/psychology [id 1...5]
+	/relationship [id 1...8]
+	/remote_work [id 1...6]
+	/shopping [id 1...8]
+	/sports_football [id 1...10]
+	/sports_swimming [id 1...6]
+	/sports_tenis [id 1...6]
+	/university [id 1...14]
+	/veterinarian [id 1...12]
